@@ -1,19 +1,16 @@
 {
-  "name": "crypto-js",
-  "title": "crypto-js",
-  "description": "JavaScript library of crypto standards.",
-  "version": "4.2.0",
-  "homepage": "http://github.com/brix/crypto-js",
-  "author": {
-    "name": "Evan Vosberg",
-    "url": "http://github.com/evanvosberg"
-  },
+  "name": "@pingleware/crypto-js",
+  "title": "@pingleware/crypto-js",
+  "description": "Merging CryptoJS with noble-post-quantum.",
+  "version": "1.0.0",
+  "homepage": "http://github.com/pingleware/pingleware-crypto",
+  "author": "PressPage Entertainment Inc DBA PINGLEWARE <maintainers@pingleware.work>",
   "repository": {
     "type": "git",
-    "url": "http://github.com/brix/crypto-js.git"
+    "url": "https://github.com/pingleware/pingleware-crypto.git"
   },
   "bugs": {
-    "url": "http://github.com/brix/crypto-js/issues"
+    "url": "https://pingleware.support"
   },
   "license": "MIT",
   "scripts": {
@@ -57,6 +54,23 @@
     "CTR",
     "CBC",
     "Base64",
-    "Base64url"
+    "Base64url",
+    "ml-kem",
+    "ml-dsa",
+    "slh-dsa",
+    "kyber",
+    "dilithium",
+    "sphincs",
+    "fips203",
+    "fips204",
+    "fips205",
+    "xwing",
+    "kitchensink",
+    "pqc",
+    "post-quantum",
+    "public-key",
+    "crypto",
+    "noble",
+    "cryptography"
   ]
 }
